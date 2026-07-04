@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chúc chị học tốt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<canvas id="pinkboard"></canvas>
+
+<div class="center-content">
+  <div class="heart-photo">
+    <svg viewBox="0 0 320 300" role="img" aria-label="Trái tim chứa ảnh">
+      <defs>
+        <clipPath id="heartClip">
+          <path d="M160,280
+                   C 60,210 10,150 10,95
+                   C 10,45 50,10 95,10
+                   C 125,10 150,25 160,55
+                   C 170,25 195,10 225,10
+                   C 270,10 310,45 310,95
+                   C 310,150 260,210 160,280 Z"/>
+        </clipPath>
+      </defs>
+      <g clip-path="url(#heartClip)">
+        <image href="photo.jpg" x="0" y="0" width="320" height="300"
+               preserveAspectRatio="xMidYMid slice"></image>
+      </g>
+      <path class="heart-outline"
+            d="M160,280
+               C 60,210 10,150 10,95
+               C 10,45 50,10 95,10
+               C 125,10 150,25 160,55
+               C 170,25 195,10 225,10
+               C 270,10 310,45 310,95
+               C 310,150 260,210 160,280 Z"/>
+    </svg>
+  </div>
+
+  <p class="caption">Chúc chị học tốt :))</p>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
